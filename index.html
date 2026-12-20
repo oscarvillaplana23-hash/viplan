@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>viplan · Páginas web para negocios</title>
+<meta name="description" content="Hacemos páginas web modernas, rápidas y pensadas para el móvil para negocios locales, y las cuidamos cada mes. Pide tu propuesta sin compromiso.">
+<meta name="theme-color" content="#F5F3EF">
+<meta property="og:title" content="viplan · Webs que trabajan para tu negocio">
+<meta property="og:description" content="Páginas web modernas, rápidas y pensadas para el móvil. Propuesta sin compromiso.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230A0A0A'/%3E%3Ccircle cx='32' cy='32' r='12' fill='%23E10600'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/Urbanist-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+:root{
+  --papel:#F5F3EF; --papel-2:#ECE8E1; --negro:#0A0A0A; --tinta:#2E2A27; --gris:#6E6862; --gris-c:#D9D4CC; --rojo:#E10600;
+  --g-oscuro:#9A938B;
+  --max:1200px; --pad:clamp(20px,5vw,56px);
+  --ease:cubic-bezier(.16,1,.3,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+body{background:var(--papel);color:var(--negro);font:400 18px/1.55 'Jost',system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+::selection{background:var(--negro);color:var(--papel)}
+img,svg{display:block;max-width:100%}
+[hidden]{display:none!important}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}
+:focus-visible{outline:3px solid var(--rojo);outline-offset:3px;border-radius:6px}
+h1,h2,h3,.logo{font-family:'Urbanist',system-ui,sans-serif;font-weight:700;letter-spacing:-.04em;text-wrap:balance}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+.gris{color:var(--gris)}
+.rojo{color:var(--rojo)}
+.label{font:500 13px/1.2 'Jost',sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--gris)}
+.lead{font-size:clamp(18px,1.6vw,21px);line-height:1.55;color:var(--tinta);max-width:34em}
+section{position:relative}
+
+/* logo */
+.logo{font-size:30px;line-height:1;letter-spacing:-.04em;text-decoration:none;display:inline-block}
+.i{position:relative;display:inline-block}
+.i::after{content:"";position:absolute;left:50%;top:.02em;width:.2em;height:.2em;margin-left:-.1em;border-radius:50%;background:var(--rojo)}
+
+/* botones */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6em;min-height:54px;padding:0 28px;border-radius:999px;font:600 17px/1 'Urbanist',sans-serif;letter-spacing:-.01em;text-decoration:none;border:2px solid var(--negro);cursor:pointer;transition:transform .5s var(--ease),background-color .25s,color .25s;white-space:nowrap}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-negro{background:var(--negro);color:#fff}
+.btn-negro:hover{background:#2a2725;border-color:#2a2725}
+.btn-linea{background:transparent;color:var(--negro)}
+.btn-linea:hover{background:var(--negro);color:#fff}
+.btn:active{transform:scale(.97)}
+.oscuro .btn-linea{color:#fff;border-color:#fff}
+.oscuro .btn-linea:hover{background:#fff;color:var(--negro)}
+
+/* cabecera */
+.cab{position:sticky;top:0;z-index:20;background:var(--papel);transition:box-shadow .3s}
+.cab.sombra{box-shadow:0 1px 0 var(--gris-c)}
+.cab .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:24px}
+.nav{display:flex;align-items:center;gap:32px}
+.nav a{font:500 16px 'Jost';text-decoration:none;color:var(--tinta)}
+.nav a:hover{color:var(--negro);text-decoration:underline}
+.nav a.btn{color:#fff;text-decoration:none}
+.cab .btn{min-height:44px;padding:0 20px;font-size:15px}
+@media (max-width:860px){.nav a:not(.btn):not(.ig-cab){display:none}}
+
+/* hero */
+.hero{padding:clamp(40px,7vw,96px) 0 clamp(56px,8vw,112px)}
+.hero .wrap{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(32px,5vw,72px);align-items:end}
+.hero h1{font-size:clamp(52px,8.2vw,96px);line-height:.95}
+.hero h1 span{display:block}
+.hero h1 .gris{font-size:.66em;line-height:1.02;margin-top:.22em}
+.hero .lead{margin-top:32px}
+.acciones{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+.hero-nota{margin-top:18px;font-size:15px;color:var(--gris)}
+.tienda{width:100%;max-width:480px;justify-self:end;overflow:visible}
+.tienda .pin{transform-box:fill-box;transform-origin:50% 100%;animation:caer 1.1s var(--ease) .35s both}
+.tienda .sombra{transform-box:fill-box;transform-origin:50% 50%;animation:sombra 1.1s var(--ease) .35s both}
+@keyframes caer{0%{transform:translateY(-220px);opacity:0}35%{opacity:1}70%{transform:translateY(0) scale(1.04,.94)}100%{transform:translateY(0) scale(1)}}
+@keyframes sombra{0%{transform:scale(.2);opacity:0}100%{transform:scale(1);opacity:1}}
+.tienda .letrero{font:600 15px 'Urbanist';letter-spacing:.14em}
+@media (max-width:860px){
+  .hero .wrap{grid-template-columns:1fr}
+  .tienda{justify-self:center;max-width:380px;margin-top:8px}
+}
+
+/* bloques */
+.bloque{padding:clamp(72px,10vw,136px) 0}
+.bloque h2{font-size:clamp(40px,6vw,76px);line-height:.98}
+.bloque h2 + .lead{margin-top:24px}
+
+/* problema */
+.problema .wrap{display:grid;grid-template-columns:1fr minmax(280px,380px);gap:clamp(40px,7vw,96px);align-items:center}
+.lista{list-style:none;margin-top:44px;max-width:30em}
+.lista li{font:500 clamp(19px,1.8vw,23px)/1.3 'Jost';padding:20px 0 20px 36px;border-top:2px solid var(--negro);position:relative}
+.lista li:last-child{border-bottom:2px solid var(--negro)}
+.lista li::before{content:"";position:absolute;left:2px;top:29px;width:14px;height:14px;border-radius:50%;background:var(--rojo)}
+
+/* móviles */
+.movil{position:relative;width:100%;max-width:340px;aspect-ratio:9/18.6;border-radius:48px;background:var(--negro);padding:12px;box-shadow:0 40px 70px -34px rgba(10,10,10,.45)}
+.pant{position:relative;width:100%;height:100%;border-radius:37px;overflow:hidden;background:#fff}
+.isla{position:absolute;top:13px;left:50%;width:84px;height:24px;margin-left:-42px;border-radius:20px;background:var(--negro);z-index:5}
+.err{padding:42% 28px 0;font-family:Arial,Helvetica,sans-serif}
+.err .ico{width:52px;height:52px;border-radius:50%;border:5px solid #9a948d;position:relative;margin-bottom:26px}
+.err .ico::before,.err .ico::after{content:"";position:absolute;left:19px;width:5px;background:#9a948d;border-radius:3px}
+.err .ico::before{top:8px;height:18px}.err .ico::after{top:30px;height:5px}
+.err b{display:block;font:600 22px/1.2 'Urbanist';letter-spacing:-.02em;margin-bottom:12px;color:#222}
+.err p{font-size:14px;color:#77716B;line-height:1.45}
+.err code{display:block;margin-top:18px;font:12px/1.3 monospace;color:#aaa;word-break:break-all}
+.err span{display:inline-block;margin-top:34px;padding:12px 20px;border-radius:30px;background:#e9e6e1;font-size:14px;color:#666}
+.problema .movil{transform:rotate(3deg);justify-self:center}
+.problema .movil .punto{position:absolute;right:-16px;top:-16px;width:48px;height:48px;border-radius:50%;background:var(--rojo);box-shadow:0 0 0 8px var(--papel)}
+@media (max-width:860px){.problema .wrap{grid-template-columns:1fr}.problema .movil{max-width:300px}}
+
+/* antes/después */
+.compara{background:var(--papel-2)}
+.compara .wrap{display:grid;grid-template-columns:1fr minmax(300px,380px);gap:clamp(40px,7vw,96px);align-items:center}
+.comparador{justify-self:center;width:100%;max-width:360px}
+.comparador .etqs{display:flex;justify-content:space-between;margin-bottom:16px}
+.comparador .movil{max-width:none;touch-action:pan-y}
+.capa{position:absolute;inset:0}
+.capa.nueva{clip-path:inset(0 0 0 var(--corte,50%));transition:clip-path .08s linear}
+.divisor{position:absolute;top:0;bottom:0;left:var(--corte,50%);width:3px;margin-left:-1.5px;background:var(--rojo);z-index:6;pointer-events:none}
+.divisor::after{content:"";position:absolute;top:50%;left:50%;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;background:var(--rojo);box-shadow:0 0 0 6px rgba(225,6,0,.18),0 8px 18px -6px rgba(0,0,0,.4);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44' fill='none' stroke='%23fff' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M17 15l-6 7 6 7M27 15l6 7-6 7'/%3E%3C/svg%3E")}
+.rango{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;z-index:7;margin:0}
+.rango:focus-visible ~ .divisor::after{outline:3px solid var(--negro);outline-offset:4px}
+.ayuda{margin-top:18px;font-size:15px;color:var(--gris);text-align:center}
+/* pantalla vieja */
+.vieja{background:#f2f2f2;font-family:'Times New Roman',Times,serif;color:#333}
+.vieja .c{background:#2a4d8f;color:#fff;padding:52px 14px 12px;font:700 19px/1.1 'Times New Roman',serif}
+.vieja .m{background:#c9c9c9;font:10px Arial,sans-serif;padding:5px 8px;color:#222;white-space:nowrap;overflow:hidden}
+.vieja .t{padding:12px;font-size:12px;line-height:1.35}
+.vieja .t p{margin-bottom:8px}
+.vieja .img{height:96px;background:repeating-linear-gradient(45deg,#ddd 0 9px,#e8e8e8 9px 18px);margin:8px 0;display:grid;place-items:center;font:11px Arial;color:#999}
+.vieja .l{color:#1a3fc4;text-decoration:underline}
+.vieja .ck{position:absolute;left:0;right:0;bottom:0;background:#333;color:#eee;font:11px/1.35 Arial,sans-serif;padding:14px 12px 26px}
+/* pantalla nueva */
+.nueva{background:var(--papel);font-family:'Jost',sans-serif}
+.nueva .foto{height:43%;background:radial-gradient(70% 60% at 70% 30%,#6a625a 0%,#2b2723 55%,#121110 100%);position:relative;display:flex;flex-direction:column;justify-content:flex-end;padding:0 22px 22px;color:#fff}
+.nueva .foto::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.03) 0 2px,transparent 2px 5px)}
+.nueva .foto small{position:relative;font:500 10.5px 'Jost';letter-spacing:.16em;text-transform:uppercase;color:#f1ede7;display:flex;align-items:center;gap:7px}
+.nueva .foto small i{width:7px;height:7px;border-radius:50%;background:#3ad16b;display:inline-block}
+.nueva .foto b{position:relative;display:block;font:700 32px/1 'Urbanist';letter-spacing:-.04em;margin-top:8px}
+.nueva .estr{display:flex;align-items:center;gap:8px;padding:16px 22px 0;font-size:13px;color:#57524d}
+.nueva .estr svg{width:68px;height:12px}
+.nueva .bts{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:14px 22px}
+.nueva .bt{border-radius:30px;padding:13px 6px;text-align:center;font:600 15px 'Urbanist';border:2px solid var(--negro)}
+.nueva .bt.a{background:var(--negro);color:#fff}
+.nueva .serv{padding:2px 22px}
+.nueva .serv div{display:flex;justify-content:space-between;padding:10px 0;border-top:1px solid var(--gris-c);font-size:13px}
+.nueva .serv span:last-child{color:var(--gris)}
+@media (max-width:860px){.compara .wrap{grid-template-columns:1fr}.comparador{max-width:320px}}
+
+/* qué incluye */
+.incluye .cabeza{max-width:760px}
+.plano{display:grid;grid-template-columns:1fr minmax(260px,330px) 1fr;gap:clamp(24px,4vw,56px);align-items:center;margin-top:clamp(48px,6vw,80px)}
+.plano .movil{justify-self:center}
+.notas{list-style:none;display:grid;gap:clamp(28px,4vw,48px)}
+.nota{position:relative}
+.nota h3{font-size:24px;line-height:1.1;letter-spacing:-.03em;display:flex;align-items:center;gap:12px}
+.nota p{margin-top:8px;color:var(--tinta);font-size:17px;line-height:1.5;max-width:22em}
+.marca{flex:none;width:28px;height:28px;border-radius:50%;background:var(--negro);color:#fff;display:grid;place-items:center;font:700 13px 'Urbanist';letter-spacing:0}
+.notas.izq{text-align:right}.notas.izq h3{flex-direction:row-reverse}.notas.izq p{margin-left:auto}
+.pin-m.in{position:static;display:inline-grid;margin:0 0 0 6px;vertical-align:middle;letter-spacing:0;box-shadow:none;background:#fff;color:var(--negro);width:22px;height:22px;font-size:11px}
+.estr .pin-m.in{background:var(--negro);color:#fff;margin-left:auto}
+.pin-m{position:absolute;z-index:6;width:26px;height:26px;margin:-13px 0 0 -13px;border-radius:50%;background:var(--negro);color:#fff;display:grid;place-items:center;font:700 12px 'Urbanist';box-shadow:0 0 0 4px rgba(245,243,239,.9)}
+.incluye .nueva .mapa{margin:12px 22px 0;height:70px;border-radius:14px;background:
+  linear-gradient(90deg,transparent 48%,#fff 48% 52%,transparent 52%) ,
+  linear-gradient(0deg,transparent 46%,#fff 46% 54%,transparent 54%),
+  linear-gradient(35deg,transparent 60%,#fff 60% 63%,transparent 63%),#dcd7cf;position:relative}
+.incluye .nueva .mapa::after{content:"";position:absolute;left:56%;top:22%;width:16px;height:16px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--rojo)}
+.extras{display:flex;flex-wrap:wrap;gap:10px;margin-top:clamp(48px,6vw,72px);justify-content:center}
+.extras span{padding:12px 20px;border:2px solid var(--negro);border-radius:999px;font:500 16px 'Jost'}
+@media (max-width:980px){
+  .plano{grid-template-columns:1fr 1fr}
+  .plano .movil{grid-column:1/-1;grid-row:1;max-width:300px}
+  .notas.izq{text-align:left}.notas.izq h3{flex-direction:row}.notas.izq p{margin-left:0}
+}
+@media (max-width:600px){.plano{grid-template-columns:1fr}}
+
+/* oscuro */
+.oscuro{background:var(--negro);color:#fff}
+.oscuro .gris{color:var(--g-oscuro)}
+.oscuro .lead{color:#d9d4cc}
+.oscuro .label{color:var(--g-oscuro)}
+.noche .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(40px,7vw,96px);align-items:center}
+.noche h2 span{display:block}
+.reloj{width:min(100%,360px);justify-self:center}
+.reloj .minutero{transform-origin:180px 180px;animation:gira 60s linear infinite}
+@keyframes gira{to{transform:rotate(360deg)}}
+.aviso{display:flex;gap:14px;align-items:center;background:#1d1b1a;border-radius:20px;padding:16px 18px;margin-top:40px;max-width:420px;box-shadow:0 24px 40px -24px rgba(0,0,0,.8)}
+.aviso .ap{flex:none;width:44px;height:44px;border-radius:11px;background:var(--papel);color:var(--negro);display:grid;place-items:center;font:700 12px 'Urbanist'}
+.aviso b{font:600 16px 'Urbanist';letter-spacing:-.01em;display:flex;justify-content:space-between;gap:12px}
+.aviso b small{font:400 13px 'Jost';color:var(--g-oscuro)}
+.aviso p{font-size:15px;color:#cfc9c2;line-height:1.35;margin-top:2px}
+.aviso-nota{font-size:13px;color:var(--g-oscuro);margin-top:10px}
+.cuidado{margin-top:clamp(80px,10vw,128px);padding-top:clamp(48px,6vw,72px);border-top:1px solid #2f2c2a;display:grid;grid-template-columns:1fr 1.2fr;gap:clamp(32px,6vw,80px)}
+.cuidado h2{font-size:clamp(34px,4.4vw,56px)}
+.cuidado ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:0 32px}
+.cuidado li{padding:18px 0 18px 30px;border-top:1px solid #2f2c2a;position:relative;font-size:18px;line-height:1.35}
+.cuidado li::before{content:"";position:absolute;left:0;top:25px;width:10px;height:10px;border-radius:50%;background:var(--rojo)}
+.cuidado li span{display:block;font-size:15px;color:var(--g-oscuro);margin-top:2px}
+@media (max-width:860px){.noche .wrap,.cuidado{grid-template-columns:1fr}.reloj{max-width:260px;grid-row:1}}
+@media (max-width:560px){.cuidado ul{grid-template-columns:1fr}}
+
+/* pasos */
+.pasos .fila{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,4vw,48px);margin-top:clamp(48px,6vw,80px);position:relative}
+.pasos .fila::before{content:"";position:absolute;left:30px;right:calc(33.33% - 30px);top:30px;height:2px;background:var(--negro)}
+.paso{position:relative}
+.bola{position:relative;width:60px;height:60px;border-radius:50%;background:var(--papel);border:2.5px solid var(--negro);display:grid;place-items:center;font:700 22px 'Urbanist'}
+.paso.ult .bola{background:var(--rojo);border-color:var(--rojo);color:#fff}
+.paso h3{font-size:clamp(26px,2.6vw,34px);line-height:1.05;margin-top:28px}
+.paso p{margin-top:12px;color:var(--tinta);max-width:20em}
+@media (max-width:760px){
+  .pasos .fila{grid-template-columns:1fr;gap:40px}
+  .pasos .fila::before{left:29px;right:auto;top:30px;bottom:30px;width:2px;height:auto}
+  .paso{padding-left:88px;min-height:60px}.bola{position:absolute;left:0;top:0}.paso h3{margin-top:10px}
+}
+
+/* para quién */
+.quien{padding:clamp(56px,8vw,96px) 0;border-top:2px solid var(--negro);border-bottom:2px solid var(--negro)}
+.quien p.grande{font:700 clamp(30px,4.6vw,60px)/1.12 'Urbanist';letter-spacing:-.04em;text-wrap:balance}
+.quien .grande span{color:var(--gris)}
+.quien .grande i{display:inline-block;width:.24em;height:.24em;border-radius:50%;background:var(--rojo);vertical-align:.18em;margin:0 .18em}
+
+/* preguntas */
+.faq .wrap{display:grid;grid-template-columns:1fr 1.5fr;gap:clamp(32px,6vw,96px)}
+.faq details{border-top:2px solid var(--negro)}
+.faq details:last-child{border-bottom:2px solid var(--negro)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:24px;padding:24px 0;font:600 clamp(20px,2vw,24px)/1.2 'Urbanist';letter-spacing:-.02em}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary .mas{flex:none;width:32px;height:32px;border-radius:50%;border:2px solid var(--negro);position:relative;transition:transform .4s var(--ease),background-color .2s}
+.faq summary .mas::before,.faq summary .mas::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:2px;margin:-1px 0 0 -6px;background:var(--negro)}
+.faq summary .mas::after{transform:rotate(90deg)}
+.faq details[open] .mas{transform:rotate(45deg);background:var(--negro)}
+.faq details[open] .mas::before,.faq details[open] .mas::after{background:#fff}
+.faq summary:hover{color:var(--tinta)}
+.faq .resp{padding:0 56px 26px 0;color:var(--tinta);max-width:38em}
+@media (max-width:860px){.faq .wrap{grid-template-columns:1fr}}
+
+/* contacto */
+.contacto .wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(40px,7vw,96px)}
+.vias{display:grid;gap:12px;margin-top:40px;max-width:420px}
+.vias .btn{justify-content:flex-start;padding:0 24px;min-height:62px;font-size:18px}
+.vias .btn small{margin-left:auto;font:400 14px 'Jost';opacity:.7}
+form{background:#fff;border-radius:28px;padding:clamp(24px,4vw,44px);box-shadow:0 30px 60px -40px rgba(10,10,10,.35)}
+form h3{font-size:28px;line-height:1.1}
+form .sub{color:var(--gris);font-size:16px;margin-top:8px}
+.campo{display:grid;gap:8px;margin-top:22px}
+.campo label,.campo legend{font:500 15px 'Jost';color:var(--tinta)}
+.campo label small{color:var(--gris);font-weight:400}
+input[type=text],input[type=tel],textarea{width:100%;font:400 17px 'Jost';color:var(--negro);background:var(--papel);border:2px solid transparent;border-radius:14px;padding:14px 16px;transition:border-color .2s,background-color .2s;caret-color:var(--rojo)}
+textarea{min-height:110px;resize:vertical}
+input::placeholder,textarea::placeholder{color:#6E6862}
+input:hover,textarea:hover{border-color:var(--gris-c)}
+input:focus,textarea:focus{outline:none;border-color:var(--negro);background:#fff}
+.campo.error input{border-color:var(--rojo)}
+.msg-error{font-size:14px;color:#B00500;display:none}
+.campo.error .msg-error{display:block}
+fieldset{border:0}
+.opciones{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.opciones label{position:relative}
+.opciones input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.opciones span{display:inline-block;padding:10px 18px;border:2px solid var(--gris-c);border-radius:999px;font:500 15px 'Jost';cursor:pointer;transition:all .2s}
+.opciones input:hover + span{border-color:var(--negro)}
+.opciones input:checked + span{background:var(--negro);border-color:var(--negro);color:#fff}
+.opciones input:focus-visible + span{outline:3px solid var(--rojo);outline-offset:2px}
+form .btn{width:100%;margin-top:28px;min-height:58px;font-size:18px}
+.privacidad{font-size:13px;color:var(--gris);margin-top:14px;line-height:1.45}
+.listo{display:none;margin-top:24px;padding:20px;border-radius:18px;background:var(--papel)}
+.listo.ver{display:block}
+.listo b{font:600 18px 'Urbanist'}
+.listo p{font-size:15px;color:var(--tinta);margin-top:6px}
+.listo .acciones{margin-top:14px}
+.listo .btn{width:auto;margin:0;min-height:46px;font-size:15px}
+@media (max-width:900px){.contacto .wrap{grid-template-columns:1fr}}
+
+/* pie */
+.pie{padding:clamp(72px,10vw,120px) 0 40px}
+.pie .logo-xl{font-size:clamp(96px,20vw,240px);line-height:.9;letter-spacing:-.05em}
+.pie .lema{font:600 clamp(22px,2.6vw,32px)/1.15 'Urbanist';letter-spacing:-.02em;margin-top:clamp(44px,5vw,72px);color:#d9d4cc}
+.pie .base{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;margin-top:clamp(56px,8vw,96px);padding-top:24px;border-top:1px solid #2f2c2a;font-size:15px;color:var(--g-oscuro)}
+.pie .base a{color:#fff}
+
+
+/* instagram */
+.ig-cab{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;border:2px solid var(--negro);color:var(--negro)!important;transition:background-color .2s,color .2s}
+.ig-cab svg{width:20px;height:20px}
+.ig-cab:hover{background:var(--negro);color:#fff!important}
+.nav{gap:28px}
+@media (max-width:860px){.nav{gap:10px}}
+.insta .cabeza{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap}
+.insta h2 .gris{display:block}
+.rejilla{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(12px,1.6vw,20px);margin-top:clamp(40px,5vw,64px)}
+.rejilla a{display:block;border-radius:18px;overflow:hidden;aspect-ratio:4/5;background:var(--papel-2);box-shadow:0 20px 40px -30px rgba(10,10,10,.45);transition:transform .6s var(--ease)}
+.rejilla a:hover{transform:translateY(-6px)}
+.rejilla img{width:100%;height:100%;object-fit:cover}
+@media (max-width:760px){.rejilla{grid-template-columns:repeat(2,1fr)}}
+
+/* revelado */
+.rv{opacity:1}
+.js .rv{opacity:0;transform:translateY(24px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.js .rv.dentro{opacity:1;transform:none}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add('js')</script>
+
+<header class="cab" id="cab">
+  <div class="wrap">
+    <a href="#inicio" class="logo" aria-label="viplan, inicio">v<span class="i">ı</span>plan</a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#incluye">Qué incluye</a>
+      <a href="#mantenimiento">Mantenimiento</a>
+      <a href="#como">Cómo trabajamos</a>
+      <a href="#preguntas">Preguntas</a>
+      <a href="https://www.instagram.com/viplan_/" class="ig-cab" target="_blank" rel="noopener" aria-label="Instagram de viplan, @viplan_"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+      <a href="#contacto" class="btn btn-negro">Pide tu propuesta</a>
+    </nav>
+  </div>
+</header>
+
+<main id="inicio">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1><span>Tu negocio es bueno.</span><span class="gris">Internet todavía no lo sabe.</span></h1>
+      <p class="lead">En viplan hacemos páginas web modernas, rápidas y pensadas para el móvil. Después la cuidamos cada mes para que tú no tengas que tocarla.</p>
+      <div class="acciones">
+        <a href="#contacto" class="btn btn-negro">Pide tu propuesta</a>
+        <a href="https://wa.me/34644750031" class="btn btn-linea" data-wa target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.6 11.6 0 0 0 4.4 3.9c1.6.7 2.3.7 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.3z"/></svg>
+          Escríbenos por WhatsApp</a>
+      </div>
+      <p class="hero-nota">Sin compromiso. Te respondemos nosotros, no un robot.</p>
+    </div>
+
+    <svg class="tienda" viewBox="0 0 480 470" role="img" aria-label="Dibujo de una tienda con un pin rojo de ubicación encima">
+      <defs>
+        <pattern id="rayas" width="64" height="10" patternUnits="userSpaceOnUse"><rect width="32" height="10" fill="#0A0A0A"/></pattern>
+      </defs>
+      <ellipse class="sombra" cx="352" cy="150" rx="30" ry="7" fill="rgba(10,10,10,.16)"/>
+      <!-- toldo -->
+      <rect x="4" y="160" width="472" height="86" fill="url(#rayas)" stroke="#0A0A0A" stroke-width="5"/>
+      <path d="M4 246 q29.5 30 59 0 q29.5 30 59 0 q29.5 30 59 0 q29.5 30 59 0 q29.5 30 59 0 q29.5 30 59 0 q29.5 30 59 0 q29.5 30 59 0" fill="#F5F3EF" stroke="#0A0A0A" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M4 246 q29.5 30 59 0 M122 246 q29.5 30 59 0 M240 246 q29.5 30 59 0 M358 246 q29.5 30 59 0" fill="#0A0A0A"/>
+      <!-- fachada -->
+      <path d="M28 262 V467 H452 V262" fill="none" stroke="#0A0A0A" stroke-width="5"/>
+      <rect x="56" y="300" width="226" height="118" fill="none" stroke="#0A0A0A" stroke-width="5"/>
+      <rect x="76" y="318" width="96" height="32" fill="none" stroke="#0A0A0A" stroke-width="3"/>
+      <text class="letrero" x="124" y="340" text-anchor="middle" fill="#0A0A0A">ABIERTO</text>
+      <rect x="318" y="300" width="104" height="167" fill="none" stroke="#0A0A0A" stroke-width="5"/>
+      <circle cx="336" cy="388" r="6" fill="#0A0A0A"/>
+      <!-- pin -->
+      <g class="pin">
+        <path d="M352 140 C352 140 310 92 310 64 a42 42 0 0 1 84 0 C394 92 352 140 352 140 Z" fill="#E10600"/>
+        <circle cx="352" cy="64" r="16" fill="#F5F3EF"/>
+      </g>
+    </svg>
+  </div>
+</section>
+
+<!-- PROBLEMA -->
+<section class="bloque problema" aria-labelledby="t-problema">
+  <div class="wrap">
+    <div class="rv">
+      <h2 id="t-problema">Te buscan. Pulsan.<br><span class="rojo">Y nada.</span></h2>
+      <p class="lead">Hoy casi todos tus clientes te buscan primero en el móvil. Si lo que encuentran no funciona, se van a la competencia sin decirte nada.</p>
+      <ul class="lista">
+        <li>Una web que no abre en el móvil</li>
+        <li>Un teléfono que no se puede pulsar</li>
+        <li>Un horario distinto en cada sitio</li>
+        <li>Ni una foto de lo que haces</li>
+      </ul>
+    </div>
+    <div class="movil rv" aria-hidden="true">
+      <div class="pant"><div class="isla"></div>
+        <div class="err">
+          <div class="ico"></div>
+          <b>No se puede acceder a este sitio web</b>
+          <p>No se ha podido encontrar la dirección del servidor de tunegocio.es</p>
+          <code>DNS_PROBE_FINISHED_NXDOMAIN</code>
+          <span>Volver a cargar</span>
+        </div>
+      </div>
+      <div class="punto"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ANTES / DESPUÉS -->
+<section class="bloque compara" aria-labelledby="t-compara">
+  <div class="wrap">
+    <div class="rv">
+      <h2 id="t-compara">Mismo negocio.<br><span class="gris">Otra primera impresión.</span></h2>
+      <p class="lead">Una web clara hace que te elijan a ti: se ve bien en el móvil, enseña lo que haces y deja llamarte con un toque.</p>
+    </div>
+    <div class="comparador rv">
+      <div class="etqs"><span class="label">Antes</span><span class="label" style="color:var(--negro)">Después</span></div>
+      <div class="movil" id="comparador" style="--corte:50%">
+        <div class="pant"><div class="isla"></div>
+          <div class="capa vieja" aria-hidden="true">
+            <div class="c">BIENVENIDOS A NUESTRA WEB</div>
+            <div class="m">INICO | NOSOTROS | SERVICIOS | GALERIA | CONTACTO</div>
+            <div class="t">
+              <p>Somos una empresa con muchos años de experiencia en el sector ofreciendo los mejores servicios a nuestros clientes con la máxima calidad y profesionalidad...</p>
+              <div class="img">imagen no disponible</div>
+              <p>Para mas información no dude en contactar con nosotros a través del formulario de la sección de contacto.</p>
+              <p class="l">Pulse aquí para ver nuestros servicios</p>
+              <p>© 2015 Todos los derechos reservados</p>
+            </div>
+            <div class="ck">Esta web utiliza cookies propias y de terceros. Si continúa navegando acepta su uso. [Aceptar]</div>
+          </div>
+          <div class="capa nueva" aria-hidden="true">
+            <div class="foto"><small><i></i>Abierto hoy · 9:00–20:00</small><b>Tu negocio</b></div>
+            <div class="estr"><svg viewBox="0 0 68 12" fill="#0A0A0A"><path id="e" d="M6 0l1.8 3.9 4.2.4-3.2 2.8.9 4.2L6 9.1 2.3 11.3l.9-4.2L0 4.3l4.2-.4z"/><use href="#e" x="14"/><use href="#e" x="28"/><use href="#e" x="42"/><use href="#e" x="56"/></svg>Opiniones de Google</div>
+            <div class="bts"><div class="bt a">Llamar</div><div class="bt">WhatsApp</div></div>
+            <div class="serv">
+              <div><span>Servicio principal</span><span>Ver precio</span></div>
+              <div><span>Segundo servicio</span><span>Ver precio</span></div>
+              <div><span>Cómo llegar</span><span>Mapa</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="divisor"></div>
+        <input class="rango" type="range" min="0" max="100" value="50" aria-label="Comparar la web antigua con la nueva">
+      </div>
+      <p class="ayuda">Ejemplo ilustrativo. Arrastra para comparar.</p>
+    </div>
+  </div>
+</section>
+
+<!-- QUÉ INCLUYE -->
+<section class="bloque incluye" id="incluye" aria-labelledby="t-incluye">
+  <div class="wrap">
+    <div class="cabeza rv">
+      <h2 id="t-incluye">Todo lo que tu cliente busca, a un toque.</h2>
+      <p class="lead">Cada web la hacemos a medida, con tu marca y tus fotos. Esto es lo que lleva siempre:</p>
+    </div>
+    <div class="plano">
+      <ul class="notas izq rv">
+        <li class="nota"><h3><span class="marca">1</span>Abierto o cerrado</h3><p>Tu horario siempre al día, para que nadie vaya y se encuentre la persiana bajada.</p></li>
+        <li class="nota"><h3><span class="marca">2</span>Tus opiniones</h3><p>Las reseñas de Google a la vista. Lo que dicen tus clientes convence más que nada.</p></li>
+        <li class="nota"><h3><span class="marca">3</span>Llamar y WhatsApp</h3><p>Un botón grande para llamarte o escribirte al momento, sin copiar números.</p></li>
+      </ul>
+      <div class="movil rv" aria-hidden="true">
+        <div class="pant"><div class="isla"></div>
+          <div class="capa nueva" style="clip-path:none">
+            <div class="foto" style="height:38%"><small><i></i>Abierto hoy · 9:00–20:00 <span class="pin-m in">1</span></small><b>Tu negocio</b></div>
+            <div class="estr"><svg viewBox="0 0 68 12" fill="#0A0A0A"><use href="#e"/><use href="#e" x="14"/><use href="#e" x="28"/><use href="#e" x="42"/><use href="#e" x="56"/></svg>Opiniones de Google <span class="pin-m in">2</span></div>
+            <div class="bts" style="position:relative"><div class="bt a">Llamar</div><div class="bt">WhatsApp</div><span class="pin-m" style="left:50%;top:50%">3</span></div>
+            <div class="serv" style="position:relative">
+              <div><span>Servicio principal <span class="pin-m in" style="background:var(--negro);color:#fff">4</span></span><span>Ver precio</span></div>
+              <div><span>Segundo servicio</span><span>Ver precio</span></div>
+                          </div>
+            <div class="mapa"><span class="pin-m" style="left:22%;top:50%">5</span></div>
+          </div>
+          <span class="pin-m" style="left:15%;top:26px">6</span>
+        </div>
+      </div>
+      <ul class="notas rv">
+        <li class="nota"><h3><span class="marca">4</span>Tus servicios claros</h3><p>Qué haces y, si quieres, cuánto cuesta. Menos preguntas y más citas.</p></li>
+        <li class="nota"><h3><span class="marca">5</span>Cómo llegar</h3><p>El mapa con tu dirección, para que te encuentren a la primera.</p></li>
+        <li class="nota"><h3><span class="marca">6</span>Rápida en el móvil</h3><p>Carga enseguida y se lee bien en cualquier pantalla, también en el ordenador.</p></li>
+      </ul>
+    </div>
+    <div class="extras rv" aria-label="También incluye">
+      <span>Diseño a medida</span><span>Tu propio dominio</span><span>Preparada para Google</span><span>Candado de seguridad</span><span>Aviso de cookies</span>
+    </div>
+  </div>
+</section>
+
+<!-- TÚ CIERRAS -->
+<section class="bloque oscuro noche" id="mantenimiento" aria-labelledby="t-noche">
+  <div class="wrap">
+    <div class="rv">
+      <h2 id="t-noche"><span>Tú cierras.</span><span class="gris">Tu web, no.</span></h2>
+      <p class="lead">Una buena web enseña tu trabajo, responde dudas y recibe mensajes mientras tú descansas.</p>
+      <div class="aviso" aria-hidden="true">
+        <div class="ap">web</div>
+        <div><b>Nuevo mensaje desde tu web <small>03:47</small></b><p>«Hola, ¿tenéis hueco el sábado?»</p></div>
+      </div>
+      <p class="aviso-nota">Ejemplo ilustrativo.</p>
+    </div>
+    <svg class="reloj rv" viewBox="0 0 360 360" aria-hidden="true">
+      <circle cx="180" cy="180" r="170" fill="none" stroke="#fff" stroke-width="5"/>
+      <g stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".5">
+        <path d="M180 22v14M180 324v14M22 180h14M324 180h14"/>
+      </g>
+      <path d="M180 180 L92 160" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+      <path class="minutero" d="M180 180 L272 222" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="180" cy="180" r="16" fill="#E10600"/>
+    </svg>
+
+    <div class="cuidado" style="grid-column:1/-1">
+      <div class="rv">
+        <h2>Y nosotros la cuidamos cada mes.</h2>
+        <p class="lead" style="margin-top:20px">Con una cuota mensual tu web sigue funcionando y al día. Tú nos escribes lo que quieres cambiar, y lo cambiamos.</p>
+      </div>
+      <ul class="rv">
+        <li>Alojamiento y dominio<span>Tu web siempre en línea.</span></li>
+        <li>Copias de seguridad<span>Si algo falla, se recupera.</span></li>
+        <li>Certificado de seguridad<span>El candado que da confianza.</span></li>
+        <li>Cambios de textos y fotos<span>Horarios, servicios, ofertas.</span></li>
+        <li>Revisión de que todo va bien<span>Botones, formularios y velocidad.</span></li>
+        <li>Alguien a quien escribir<span>Por WhatsApp o Instagram.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- CÓMO TRABAJAMOS -->
+<section class="bloque pasos" id="como" aria-labelledby="t-como">
+  <div class="wrap">
+    <div class="rv">
+      <h2 id="t-como">Tu web en tres pasos.</h2>
+      <p class="lead">Tú te encargas de tu negocio. Del resto nos encargamos nosotros.</p>
+    </div>
+    <ol class="fila rv" style="list-style:none">
+      <li class="paso"><div class="bola">1</div><h3>Hablamos</h3><p>Nos cuentas qué haces y qué necesitas. Por mensaje, por teléfono o en persona.</p></li>
+      <li class="paso"><div class="bola">2</div><h3>Te enseñamos tu propuesta</h3><p>Cómo quedaría tu web y cuánto cuesta, con precio cerrado. Sin compromiso.</p></li>
+      <li class="paso ult"><div class="bola">3</div><h3>Tu web, publicada</h3><p>La ponemos en marcha con tus textos y fotos, y a partir de ahí la cuidamos cada mes.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- PARA QUIÉN -->
+<section class="quien" aria-label="Para qué negocios">
+  <div class="wrap">
+    <p class="grande rv">Peluquerías<i></i>barberías<i></i>centros de estética<i></i>cafeterías<i></i>hornos<i></i>talleres<i></i>zapaterías <span>y cualquier negocio que quiera que le encuentren.</span></p>
+  </div>
+</section>
+
+<!-- INSTAGRAM -->
+<section class="bloque insta" id="instagram" aria-labelledby="t-insta" style="padding-top:clamp(72px,10vw,136px)">
+  <div class="wrap">
+    <div class="cabeza rv">
+      <div>
+        <h2 id="t-insta">Síguenos en Instagram.<span class="gris">@viplan_</span></h2>
+        <p class="lead">Ideas y ejemplos para que tu negocio se vea mejor en internet.</p>
+      </div>
+      <a href="https://www.instagram.com/viplan_/" class="btn btn-negro" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>Ver @viplan_</a>
+    </div>
+    <div class="rejilla rv">
+      <a href="https://www.instagram.com/viplan_/" target="_blank" rel="noopener"><img src="img/ig-1.jpg" width="640" height="800" loading="lazy" alt="Publicación de viplan: Tu negocio es bueno. Internet todavía no lo sabe."></a>
+      <a href="https://www.instagram.com/viplan_/" target="_blank" rel="noopener"><img src="img/ig-2.jpg" width="640" height="800" loading="lazy" alt="Publicación de viplan: tu web en tres pasos."></a>
+      <a href="https://www.instagram.com/viplan_/" target="_blank" rel="noopener"><img src="img/ig-3.jpg" width="640" height="800" loading="lazy" alt="Publicación de viplan: cinco señales de que tu web necesita un cambio."></a>
+      <a href="https://www.instagram.com/viplan_/" target="_blank" rel="noopener"><img src="img/ig-4.jpg" width="640" height="800" loading="lazy" alt="Publicación de viplan: Tú cierras. Tu web, no."></a>
+    </div>
+  </div>
+</section>
+
+<!-- PREGUNTAS -->
+<section class="bloque faq" id="preguntas" aria-labelledby="t-faq">
+  <div class="wrap">
+    <div class="rv">
+      <h2 id="t-faq">Lo que nos suelen preguntar.</h2>
+      <p class="lead">¿Tienes otra duda? <a href="#contacto">Escríbenos</a> y te contestamos.</p>
+    </div>
+    <div class="rv">
+      <details>
+        <summary>¿Cuánto cuesta una web?<span class="mas" aria-hidden="true"></span></summary>
+        <p class="resp">Depende de lo que necesite tu negocio. Por eso primero hablamos y después te damos una propuesta con el precio cerrado: el pago de la web y una cuota mensual de mantenimiento. Pedirla no te compromete a nada.</p>
+      </details>
+      <details>
+        <summary>¿Tengo que saber de informática?<span class="mas" aria-hidden="true"></span></summary>
+        <p class="resp">No. Nosotros la diseñamos, la publicamos y la mantenemos. Si quieres cambiar algo, nos lo dices por mensaje.</p>
+      </details>
+      <details>
+        <summary>¿Qué necesitáis de mí?<span class="mas" aria-hidden="true"></span></summary>
+        <p class="resp">Poca cosa: tus servicios, tu horario, tu dirección y algunas fotos de tu trabajo o de tu local. Si no tienes fotos buenas, lo vemos juntos.</p>
+      </details>
+      <details>
+        <summary>Ya tengo una web, pero está anticuada.<span class="mas" aria-hidden="true"></span></summary>
+        <p class="resp">Perfecto. La revisamos y te proponemos una nueva, aprovechando lo que ya tengas.</p>
+      </details>
+      <details>
+        <summary>¿Cómo se paga el mantenimiento?<span class="mas" aria-hidden="true"></span></summary>
+        <p class="resp">Con una cuota mensual que se cobra sola, por domiciliación o con tarjeta, y su factura cada mes. Te lo explicamos todo en la propuesta.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section class="bloque contacto" id="contacto" aria-labelledby="t-contacto" style="padding-top:0">
+  <div class="wrap">
+    <div class="rv">
+      <h2 id="t-contacto">¿Te echamos una mano?</h2>
+      <p class="lead">Cuéntanos qué negocio tienes y te preparamos una propuesta sin compromiso.</p>
+      <div class="vias">
+        <a class="btn btn-negro" data-wa href="https://wa.me/34644750031" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.6 11.6 0 0 0 4.4 3.9c1.6.7 2.3.7 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.3z"/></svg>
+          WhatsApp <small>Respuesta rápida</small></a>
+        <a class="btn btn-linea" href="https://ig.me/m/viplan_" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          Instagram <small>@viplan_</small></a>
+      </div>
+    </div>
+
+    <form id="form" class="rv" novalidate>
+      <h3>Pide tu propuesta</h3>
+      <p class="sub" id="form-sub">Rellénalo y te preparamos el mensaje listo para enviar.</p>
+      <div class="campo" id="c-nombre">
+        <label for="nombre">Tu nombre</label>
+        <input type="text" id="nombre" name="nombre" autocomplete="given-name" placeholder="Por ejemplo, Marta" required>
+        <span class="msg-error">Escribe tu nombre para saber a quién respondemos.</span>
+      </div>
+      <div class="campo" id="c-negocio">
+        <label for="negocio">Tu negocio</label>
+        <input type="text" id="negocio" name="negocio" autocomplete="organization" placeholder="Nombre y a qué te dedicas" required>
+        <span class="msg-error">Dinos qué negocio tienes.</span>
+      </div>
+      <fieldset class="campo">
+        <legend>¿Qué necesitas?</legend>
+        <div class="opciones">
+          <label><input type="radio" name="tipo" value="Una web nueva" checked><span>Una web nueva</span></label>
+          <label><input type="radio" name="tipo" value="Renovar mi web"><span>Renovar mi web</span></label>
+          <label><input type="radio" name="tipo" value="Aún no lo sé"><span>Aún no lo sé</span></label>
+        </div>
+      </fieldset>
+      <div class="campo">
+        <label for="mensaje">Algo más <small>(opcional)</small></label>
+        <textarea id="mensaje" name="mensaje" placeholder="Por ejemplo, tu web actual o tu Instagram"></textarea>
+      </div>
+      <button type="submit" class="btn btn-negro" id="enviar">Preparar mi mensaje</button>
+      <p class="privacidad">Solo usamos estos datos para responderte. No se guardan en esta página.</p>
+      <div class="listo" id="listo" role="status" aria-live="polite">
+        <b>Tu mensaje está listo.</b>
+        <p id="listo-txt">Cópialo y envíanoslo por Instagram. Te respondemos lo antes posible.</p>
+        <div class="acciones">
+          <button type="button" class="btn btn-negro" id="copiar">Copiar mensaje</button>
+          <a class="btn btn-linea" href="https://ig.me/m/viplan_" target="_blank" rel="noopener">Abrir Instagram</a>
+        </div>
+      </div>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="pie oscuro">
+  <div class="wrap">
+    <div class="logo logo-xl" aria-hidden="true">v<span class="i">ı</span>plan</div>
+    <p class="lema">Webs que trabajan para tu negocio.</p>
+    <div class="base">
+      <span>© <span id="anio">2026</span> viplan · Diseño de páginas web</span>
+      <span><a href="https://www.instagram.com/viplan_/" target="_blank" rel="noopener">Instagram @viplan_</a></span>
+    </div>
+  </div>
+</footer>
+
+<script>
+// Número de WhatsApp con prefijo, sin espacios ni +. Ejemplo: '34600000000'. Vacío = se oculta WhatsApp.
+const WHATSAPP = '34644750031';
+
+const $ = (s, c = document) => c.querySelector(s);
+$('#anio').textContent = new Date().getFullYear();
+
+// cabecera
+const cab = $('#cab');
+addEventListener('scroll', () => cab.classList.toggle('sombra', scrollY > 8), { passive: true });
+
+// WhatsApp
+const waBase = WHATSAPP ? 'https://wa.me/' + WHATSAPP : '';
+document.querySelectorAll('[data-wa]').forEach(a => {
+  if (!waBase) return;
+  a.hidden = false;
+  a.href = waBase + '?text=' + encodeURIComponent('Hola, vengo de vuestra web y quiero información sobre una página web para mi negocio.');
+});
+if (waBase) {
+  $('#enviar').textContent = 'Enviar por WhatsApp';
+  $('#form-sub').textContent = 'Al enviarlo se abrirá WhatsApp con tu mensaje listo.';
+}
+
+// comparador
+const comp = $('#comparador'), rango = $('.rango', comp);
+const pon = v => comp.style.setProperty('--corte', v + '%');
+rango.addEventListener('input', e => pon(e.target.value));
+
+// revelado al hacer scroll
+const io = 'IntersectionObserver' in window && new IntersectionObserver(es => es.forEach(e => {
+  if (e.isIntersecting) { e.target.classList.add('dentro'); io.unobserve(e.target); }
+}), { rootMargin: '0px 0px -8% 0px' });
+document.querySelectorAll('.rv').forEach(el => io ? io.observe(el) : el.classList.add('dentro'));
+
+// formulario
+const form = $('#form');
+let texto = '';
+form.addEventListener('submit', e => {
+  e.preventDefault();
+  let ok = true;
+  ['nombre', 'negocio'].forEach(id => {
+    const c = $('#c-' + id), v = $('#' + id).value.trim();
+    c.classList.toggle('error', !v);
+    $('#' + id).setAttribute('aria-invalid', !v);
+    if (!v && ok) { $('#' + id).focus(); ok = false; }
+  });
+  if (!ok) return;
+  const d = new FormData(form);
+  texto = `Hola, soy ${d.get('nombre').trim()}. Tengo ${d.get('negocio').trim()}. Necesito: ${d.get('tipo')}.` +
+          (d.get('mensaje').trim() ? `\n${d.get('mensaje').trim()}` : '') + `\n¿Me preparáis una propuesta?`;
+  if (waBase) {
+    window.open(waBase + '?text=' + encodeURIComponent(texto), '_blank', 'noopener');
+    $('#listo-txt').textContent = 'Se ha abierto WhatsApp con tu mensaje. Solo tienes que pulsar enviar. ¿No se abrió? Cópialo y envíanoslo por Instagram.';
+  }
+  $('#listo').classList.add('ver');
+});
+form.addEventListener('input', e => {
+  const c = e.target.closest('.campo');
+  if (c && e.target.value.trim()) { c.classList.remove('error'); e.target.removeAttribute('aria-invalid'); }
+});
+$('#copiar').addEventListener('click', async () => {
+  const b = $('#copiar');
+  try { await navigator.clipboard.writeText(texto); b.textContent = 'Copiado'; }
+  catch { b.textContent = 'No se pudo copiar'; }
+  setTimeout(() => b.textContent = 'Copiar mensaje', 2200);
+});
+</script>
+</body>
+</html>
