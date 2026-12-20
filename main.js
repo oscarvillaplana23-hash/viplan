@@ -20,28 +20,6 @@
     pon(rango.value);
   }
 
-  // Pestañas de pasos (teclado: flechas, Inicio, Fin)
-  const tabs = $$('[role="tab"]');
-  const elige = (t, foco) => {
-    tabs.forEach(x => {
-      const sel = x === t;
-      x.setAttribute('aria-selected', String(sel));
-      x.tabIndex = sel ? 0 : -1;
-      const p = document.getElementById(x.getAttribute('aria-controls'));
-      if (p) p.hidden = !sel;
-    });
-    if (foco) t.focus();
-  };
-  tabs.forEach((t, i) => {
-    t.addEventListener('click', () => elige(t, false));
-    t.addEventListener('keydown', e => {
-      const mapa = { ArrowDown: i + 1, ArrowRight: i + 1, ArrowUp: i - 1, ArrowLeft: i - 1, Home: 0, End: tabs.length - 1 };
-      if (!(e.key in mapa)) return;
-      e.preventDefault();
-      elige(tabs[(mapa[e.key] + tabs.length) % tabs.length], true);
-    });
-  });
-
   // Aparición al hacer scroll
   const rv = $$('.rv');
   if ('IntersectionObserver' in window) {
