@@ -1,0 +1,39 @@
+# viplan
+
+> viplan es el negocio de Oscar, que diseña páginas web a medida para negocios locales de Valencia (España). Las webs están pensadas para el móvil y, después de publicarlas, Oscar las mantiene cada mes. El cliente habla directamente con él.
+
+Web: https://www.viplan.es/
+Idioma: español
+
+## Servicios
+
+- Diseño web a medida: webs nuevas desde cero, con diseño, textos, fotos y dominio. Incluyen botones de llamada y WhatsApp, horario, mapa y opiniones, certificado de seguridad y dominio propio registrado a nombre del negocio.
+- Renovación de webs: rehacer una web antigua para que se vea bien en el móvil, cargue rápido y sea fácil contactar.
+- Mantenimiento mensual: alojamiento y dominio, copias de seguridad, seguridad al día, cambios de textos y fotos, y revisiones, con una cuota mensual.
+- Extras según el negocio: galería de trabajos, carta o catálogo, botón de reservas, ofertas, Instagram en la web, varios idiomas, ficha de Google, textos legales, fotos y textos.
+
+## Para quién
+
+Peluquerías, barberías, centros de estética, cafeterías, hornos, talleres, tiendas y otros negocios locales de Valencia.
+
+## Cómo trabaja
+
+1. Hablamos por WhatsApp y Oscar da un precio cerrado.
+2. Se reúnen los datos del negocio: servicios, horario, dirección y fotos.
+3. Oscar diseña la web y la enseña en un enlace de prueba.
+4. La publica con el dominio y el certificado de seguridad.
+5. La mantiene cada mes.
+
+El precio depende de cada negocio: un pago por la web y una cuota mensual de mantenimiento.
+
+## Contacto
+
+- WhatsApp: +34 644 75 00 31 (https://wa.me/34644750031)
+- Instagram: https://www.instagram.com/viplan_/
+
+## Secciones de la web
+
+- [Ejemplos de webs](https://www.viplan.es/#ejemplos)
+- [Servicios de diseño web](https://www.viplan.es/#servicios)
+- [Cómo trabajo](https://www.viplan.es/#como)
+- [Preguntas frecuentes](https://www.viplan.es/#preguntas)
