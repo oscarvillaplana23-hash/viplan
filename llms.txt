@@ -1,6 +1,6 @@
 # viplan
 
-> viplan es el negocio de Oscar, que diseña páginas web a medida para negocios locales de Valencia (España). Las webs están pensadas para el móvil y, después de publicarlas, Oscar las mantiene cada mes. El cliente habla directamente con él.
+> viplan es el negocio de Oscar, que diseña páginas web a medida para negocios locales de Valencia (España) y les ayuda a que sus clientes los encuentren en Google (posicionamiento o SEO local). Las webs están pensadas para el móvil y, después de publicarlas, Oscar las mantiene cada mes. El cliente habla directamente con él.
 
 Web: https://www.viplan.es/
 Idioma: español
@@ -9,8 +9,9 @@ Idioma: español
 
 - Diseño web a medida: webs nuevas desde cero, con diseño, textos, fotos y dominio. Incluyen botones de llamada y WhatsApp, horario, mapa y opiniones, certificado de seguridad y dominio propio registrado a nombre del negocio.
 - Renovación de webs: rehacer una web antigua para que se vea bien en el móvil, cargue rápido y sea fácil contactar.
+- Que te encuentren en Google (posicionamiento o SEO local): textos con las palabras que buscan los clientes, ficha de Google, enlace para pedir opiniones, velocidad y un resumen de resultados que se entiende. No se garantiza ningún puesto, porque el orden lo decide Google.
 - Mantenimiento mensual: alojamiento y dominio, copias de seguridad, seguridad al día, cambios de textos y fotos, y revisiones, con una cuota mensual.
-- Extras según el negocio: galería de trabajos, carta o catálogo, botón de reservas, ofertas, Instagram en la web, varios idiomas, ficha de Google, textos legales, fotos y textos.
+- Extras según el negocio: galería de trabajos, carta o catálogo, botón de reservas, ofertas, Instagram en la web, varios idiomas, textos legales, fotos y textos.
 
 ## Para quién
 
@@ -34,6 +35,6 @@ El precio depende de cada negocio: un pago por la web y una cuota mensual de man
 ## Secciones de la web
 
 - [Ejemplos de webs](https://www.viplan.es/#ejemplos)
-- [Servicios de diseño web](https://www.viplan.es/#servicios)
+- [Webs y Google](https://www.viplan.es/#servicios)
 - [Cómo trabajo](https://www.viplan.es/#como)
 - [Preguntas frecuentes](https://www.viplan.es/#preguntas)
